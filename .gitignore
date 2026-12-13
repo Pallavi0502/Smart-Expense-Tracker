@@ -1,0 +1,16 @@
+
+# React dependencies and build files
+**/node_modules/
+**/build/
+
+# Java Maven build files
+**/target/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.idea/
+.vscode/
